@@ -1,0 +1,157 @@
+.body{
+    height: calc(100vh - 100px);
+    width: 100%;
+    object-fit:fill;
+    display: flex;
+    position: relative;
+    justify-content: column;
+    z-index: 0;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+
+    .back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #990011;
+  color: #fcf6f5;
+  border: none;
+  padding: 20px 10px;
+  border-radius: 50%;
+  font-size: 16px;
+  cursor: pointer;
+  display: none;
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+  box-shadow: 4px 4px 10px black;
+
+  &:hover {
+    background-image: linear-gradient(to bottom, #fcf6f5, #990011);
+  }
+}
+
+    .wheelleft{
+        height: 100%;
+        width: 25%;
+        z-index: 1;
+        overflow: hidden;
+
+        img{
+            position: absolute;
+            left: -25%;
+            top: 30px;
+            opacity: 0.6;
+            animation: rotate-wheel 30s linear infinite;
+        }
+
+        @keyframes rotate-wheel {
+            from {
+                transform:rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    }
+    .box{
+        height: 60%;
+        background-color: #990011;
+        width: 30%;
+        border-radius: 35px;
+        box-shadow: 3px 3px 10px black;
+        gap: 8px;
+
+        .head{
+            color: #fcf6f5;
+            font-size: 30PX;
+        }
+
+        .text{
+            height: 40px;
+            width: 70%;
+
+            input{
+                height: 100%;
+                width: 100%;
+                background-color: #fff1f3;
+                color: #990011;
+                padding: 8px;
+                border-radius: 10px;
+            }
+        }
+        .email{
+            height: 40px;
+            width: 70%;
+
+            input{
+                height: 100%;
+                width: 100%;
+                background-color: #fff1f3;
+                color: #990011;
+                padding: 8px;
+                border-radius: 10px;
+            }
+        }
+        .message{
+            height: 40%;
+            width: 70%;
+
+            textarea{
+                height: 100%;
+                width: 100%;
+                background-color: #fff1f3;
+                color: #990011;
+                padding: 8px;
+                border-radius: 10px;
+            }
+        }
+        .btn{
+            height: 40px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            button{
+                height: 40px;
+                width: 70%;
+                border-radius: 30px;
+                background-color: #fcf6f5;
+                color: #990011;
+                box-shadow: 3px 3px 10px black;
+
+            }
+
+        }
+
+    }
+    
+
+    .wheelright{
+        height: 100%;
+        width: 25%;
+        z-index: 1;
+        max-width: 600px;
+        overflow: hidden;
+
+        img{
+            position: absolute;
+            right: -25%;
+            top: 30px;
+            opacity: 0.6;
+            animation: rotate-wheel1 30s linear infinite;
+
+
+        }
+        @keyframes rotate-wheel1 {
+            from {
+                transform:rotate(0deg);
+            }
+            to {
+                transform: rotate(-360deg);
+            }
+        }
+
+    }
+}

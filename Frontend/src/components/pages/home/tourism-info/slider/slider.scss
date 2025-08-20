@@ -1,0 +1,89 @@
+.slider-container {
+    width: 75%;
+    margin: auto;
+    position: relative;
+    bottom: 0;
+    z-index: 2;
+
+    .card {
+        margin-top: 20px;
+
+        .slick-slide > div{
+            margin: 0 10px;
+        }
+
+        .slick-prev,
+        .slick-next {
+            color: #990015 !important;
+            z-index: 10;  
+
+            &::before {
+                color: #990015 !important;  
+                font-size: 24px;  
+        }
+        }
+
+
+        .slick-prev:hover,
+        .slick-next:hover {
+            opacity: 1;
+            transform: scale(1.1); 
+        }
+
+        .Info {
+            background-color: white;
+            height: 400px;
+            color: black;
+            border-radius: 20px;
+
+            .Info1 {
+                height: 200px;
+                border-top-left-radius: 20px;
+                border-top-right-radius: 20px;
+                background-color: #990015;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                img {
+                    height: 150px;
+                    width: 150px;
+                    border-radius: 50%;
+                }
+            }
+
+            .details {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 10px;
+                padding: 10px;
+                text-align: center;
+            
+                .detail-text {
+                    font-size: 16px;
+                    font-weight: 700;
+                }
+            
+
+                .button {
+                    position: absolute;
+                    background-color: #990015;
+                    color: #fcf6f5;
+                    font-size: 15px;
+                    padding: 10px 15px;
+                    border-radius: 10px;
+                    cursor: pointer;
+                    bottom: 20px;
+                    transition: background 0.3s;
+
+                    &:hover {
+                        background-color: #7a0010;
+                        box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.4);
+                    }
+                }
+            }
+        }
+    }
+}

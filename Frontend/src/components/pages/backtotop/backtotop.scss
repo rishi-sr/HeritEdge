@@ -1,0 +1,21 @@
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+  background-color: #990011;
+  color: #fcf6f5;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 50%;
+  font-size: 16px;
+  cursor: pointer;
+  display: none;
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+  box-shadow: 4px 4px 10px black;
+  font-size:xx-large;
+
+  &:hover {
+    background-image: linear-gradient(to bottom, #fcf6f5, #990011);
+  }
+}

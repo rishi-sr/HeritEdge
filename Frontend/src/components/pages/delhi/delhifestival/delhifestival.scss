@@ -1,0 +1,150 @@
+  
+.header{
+  height: 70vh;
+  overflow: hidden;
+  position: relative;
+
+   &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 200vh;
+    width: 100%;
+    background-image: url('./festival2.png');
+    background-size: contain;
+    background-position: center;
+    opacity: 0.05;
+    z-index: -1000;
+  }
+
+  .heading{
+    position: relative;
+    width: 100%;
+    margin: 50px 0;
+    height: 5vh;
+
+
+      h1 {
+      position: absolute;
+      font-size: 4vh;
+      top: 0;
+      left: 0;
+      background-color: #990011;
+      color: #fcf6f5;
+      padding: 10px 250px;
+      border-radius: 0 40px 40px 0;
+      box-shadow: 2px 2px 6px black;
+      z-index: 1;
+    }
+
+    .horizontal-line {
+          height: 4px;
+          background-color: #990011;
+          width: 100%;
+          position: absolute;
+          top: 70%;
+          left: 0;
+          z-index: 0;
+      box-shadow: 2px 2px 6px black;
+    }
+  }
+ 
+
+  .cards {
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  gap: 20px;
+  width: 100%;
+  padding: 0 30px;
+  height: 60vh;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  .contentbox {
+    flex: 0 0 auto;
+    width: 44vh;
+    height: 50vh;
+    border-radius: 20px;
+    background-color: #990011;
+    scroll-snap-align: start;
+    box-shadow: 3px 3px 10px black;
+
+    .photo {
+      height: 25vh;
+      width: 44vh;
+      border-radius: 20px;
+
+      img {
+        height: 100%;
+        width: 100%;
+        border-radius: 20px;
+      }
+    }
+  }
+
+  .contenttext {
+    height: 25vh;
+    
+    color: #fcf6f5;
+    position: relative;
+
+    p {
+      height: 16vh;
+      font-size: 1.7vh;
+      padding: 20px;
+      text-align: justify;
+      overflow: hidden;
+    }
+    .btn-text{
+      height: 5vh;
+      width: 12vh;
+      border-radius: 20px;
+      border: none;
+      box-shadow: 2px 2px 10px black;
+      margin-left: 16vh;
+      align-self: center;
+      margin-top: 1.6vh;
+      color: #990011;
+      transition: color 0.2s ease-in-out;
+
+
+      &:hover{
+        background-image: linear-gradient(to bottom, #fcf6f5, #990011);
+        color: #fcf6f5;
+
+      }
+      
+    }
+  }
+}
+}
+.slider-buttons {
+  display: flex;
+  gap: 10px;
+  margin-right: 40px;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  gap: 40px;
+
+  button {
+    background-color: #990011;
+    color: #fcf6f5;
+    border: none;
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 20%;
+    cursor: pointer;
+    box-shadow: 2px 2px 6px black;
+
+    &:hover {
+      background-color: #b22234;
+    }
+  }
+}

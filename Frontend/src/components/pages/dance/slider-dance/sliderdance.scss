@@ -1,0 +1,271 @@
+.slider-container {
+    width: 75%;
+    margin: auto;
+    position: relative;
+    bottom: 0;
+    z-index: 2;
+
+    .card {
+        margin-top: 20px;
+
+        .slick-slide > div{
+            margin: 0 10px;
+        }
+
+        .slick-prev,
+        .slick-next {
+            color: #990015 !important;
+            z-index: 10;  
+
+            &::before {
+                color: #990015 !important;  
+                font-size: 24px;  
+        }
+        }
+
+
+        .slick-prev:hover,
+        .slick-next:hover {
+            opacity: 1;
+            transform: scale(1.1); 
+        }
+
+        .Info {
+            background-color: white;
+            height: 400px;
+            color: black;
+            border-radius: 20px;
+
+            .Info1 {
+                height: 200px;
+                border-top-left-radius: 20px;
+                border-top-right-radius: 20px;
+                background-color: #990015;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                img {
+                    height: 150px;
+                    width: 150px;
+                    border-radius: 50%;
+                }
+            }
+
+            .details {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                gap: 10px;
+                padding: 10px;
+                text-align: center;
+            
+                .detail-text {
+                    font-size: 16px;
+                    font-weight: 700;
+                }
+            
+
+                .button {
+                    position: absolute;
+                    background-color: #990015;
+                    color: #fcf6f5;
+                    font-size: 15px;
+                    padding: 10px 15px;
+                    border-radius: 10px;
+                    cursor: pointer;
+                    bottom: 20px;
+                    transition: background 0.3s;
+
+                    &:hover {
+                        background-color: #7a0010;
+                        box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.4);
+                    }
+                }
+            }
+        }
+    }
+}
+@media (max-width: 1366px) {
+    .slider-container {
+        width: 90%;
+    
+        .card {
+          .slick-slide > div {
+            margin: 0 8px;
+            height: calc(100vh - 200px);
+          }
+    
+          .Info {
+            height: 280px;
+    
+            .Info1 {
+              height: 130px;
+    
+              img {
+                height: 80px;
+                width: 80px;
+              }
+            }
+    
+            .details {
+              .detail-text {
+                font-size: 14px;
+              }
+    
+              .button {
+                font-size: 14px;
+                padding: 8px 12px;
+              }
+            }
+          }
+        }
+      }
+  }
+@media (max-width: 1024px) {
+    .slider-container {
+        width: 80%;
+  
+        .card {
+          margin-top: 20px;
+  
+          .slick-slide > div{
+              margin: 0 10px;
+          }
+  
+          .slick-prev,
+          .slick-next {
+              color: #990015 !important;
+              z-index: 10;  
+  
+              &::before {
+                  color: #990015 !important;  
+                  font-size: 24px;  
+          }
+          }
+  
+  
+          .slick-prev:hover,
+          .slick-next:hover {
+              opacity: 1;
+              transform: scale(1.1); 
+          }
+  
+          .Info {
+              background-color: white;
+              height: 300px;
+              color: black;
+              border-radius: 20px;
+  
+              .Info1 {
+                  height: 150px;
+                  border-top-left-radius: 20px;
+                  border-top-right-radius: 20px;
+                  background-color: #990015;
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+  
+                  img {
+                      height: 100px;
+                      width: 100px;
+                      border-radius: 50%;
+                  }
+              }
+  
+              .details {
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  align-items: center;
+                  gap: 10px;
+                  padding: 10px;
+                  text-align: center;
+              
+                  .detail-text {
+                      font-size: 16px;
+                      font-weight: 700;
+                  }
+              
+  
+                  .button {
+                      background-color: #990015;
+                      color: #fcf6f5;
+                      font-size: 15px;
+                      padding: 10px 15px;
+                      border-radius: 10px;
+                      cursor: pointer;
+                      transition: background 0.3s;
+  
+                      &:hover {
+                          background-color: #7a0010;
+                          box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.4);
+                      }
+                  }
+              }
+          }
+      }
+      }
+  }
+  
+  @media (max-width: 768px) {
+    .slider-container {
+      width: 95%;
+    }
+  
+    .slider-container .card .Info {
+      height: auto; 
+    }
+  
+    .slider-container .card .Info1 {
+      height: 180px;
+  
+      img {
+        height: 120px;
+        width: 120px;
+      }
+    }
+  
+    .slider-container .card .details {
+      padding: 8px;
+  
+      .detail-text {
+        font-size: 14px;
+      }
+  
+      .button {
+        font-size: 14px;
+        padding: 8px 12px;
+      }
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .slider-container {
+      width: 100%;
+    }
+  
+    .slider-container .card .Info1 {
+      height: 150px;
+  
+      img {
+        height: 100px;
+        width: 100px;
+      }
+    }
+  
+    .slider-container .card .details {
+      padding: 6px;
+  
+      .detail-text {
+        font-size: 13px;
+      }
+  
+      .button {
+        font-size: 13px;
+        padding: 6px 10px;
+      }
+    }
+  }
+  

@@ -1,0 +1,181 @@
+.About{
+    height: calc(100vh - 100px);
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+
+
+    
+
+    
+    .card {
+        width: 25rem;
+        height: 35rem;
+        border-radius: 25px;
+        background-color: #991115;
+        box-shadow: 8px 8px 30px black;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        box-sizing: border-box;
+        position: relative;
+        transition: transform 0.3s ease;
+      
+        &:hover {
+          transform: scale(1.02);
+          
+          .text {
+            opacity: 1;
+            transition: opacity 0.5s ease-in-out;
+          }
+        }
+      
+        .icon {
+          img {
+            height: 15rem;
+            width: 15rem;
+            margin-bottom: 1rem;
+          }
+        }
+      
+        .Header {
+          font-size: 2.5rem;
+          font-family: 'Times New Roman', Times, serif;
+          color: #fcf6f5;
+          margin-bottom: 1rem;
+          text-align: center;
+        }
+      
+        .text {
+          font-size: 0.9rem;
+          color: #fcf6f5;
+          text-align: justify;
+          opacity: 0; 
+          max-height: 20rem;
+          overflow-y: auto;
+          padding: 10px;
+        }
+      }
+      
+}
+
+// Team member
+
+.team{
+    height: 100vh;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    gap: 40px;
+
+
+    .body {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        z-index: 0;
+    
+        .wheelleft, .wheelright {
+          position: absolute;
+          height: 100%;
+          width: 50%;
+          opacity: 0.3;
+    
+          img {
+            height: 100%;
+            animation: rotate-wheel 30s linear infinite;
+          }
+        }
+    
+        .wheelleft {
+          left: 0;
+          transform: translateX(-40%);
+    
+          img {
+            left: -25%;
+          }
+        }
+    
+        .wheelright {
+          right: 0;
+          transform: translateX(40%);
+    
+          img {
+            right: -45%;
+          }
+        }
+      }
+    
+
+    .cardteam{
+        height: 60vh;
+        width: 40vh;
+        background-color: #991115;
+        color: #fcf6f5;
+        border-radius: 50px;
+        box-shadow: 2px 5px 15px black;
+        overflow: hidden;
+        position: relative;
+        
+
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter:blur(6px);
+            z-index: 1;
+            transition: filter 0.3s ease;
+        }
+
+        .overlay {
+            position: absolute;
+            height: 90%;
+            bottom: 0;
+            width: 100%;
+            background:linear-gradient(to bottom, transparent, black);
+            text-align: center;
+            padding: 10px;
+            z-index: 2;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+      
+            .Name {
+                position: absolute;
+                width: 100%;
+                bottom: 100px;
+                left: 50%;
+                transform: translateX(-50%);
+              font-size: 1.8rem;
+              font-weight: bold;
+              text-align: center;
+            }
+      
+            .role {
+                position: absolute;
+                transform: translateX(-50%);
+                left: 50%;
+                bottom: 70px;
+              font-size: 1rem;
+              font-style: italic;
+            }
+        }
+    }
+
+    .cardteam:hover{
+        img{
+          filter:blur(0px);
+        }
+
+        .overlay{
+            opacity: 1;
+        }
+    }
+}
+

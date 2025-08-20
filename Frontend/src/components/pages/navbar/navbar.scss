@@ -1,0 +1,249 @@
+.navbar {
+    height: 100px;  
+  
+    .wrapper {
+      max-width: 1366px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+      padding: 0 20px;
+      position: sticky;
+  
+      #logo {
+        height: 70px;
+        width: 70px;
+      }
+  
+      .part1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+      }
+  
+      .part2 {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        font-size: 20px;
+
+
+        button{
+          background-color: #990011;
+          border: none;
+          color: #fcf6f5;
+          border-radius: 25px;
+          padding: 0 20px;
+          cursor: alias;
+        }
+      }
+  
+      span {
+        font-weight: bold;
+        font-size: 40px;
+        color: #990011;
+      }
+  
+      .bar {
+        display: flex;
+        gap: 25px;
+  
+        .hover {
+          padding: 3px;
+        }
+  
+        .hover:hover {
+          transform: scale(1.2);
+          padding: 3px;
+          border-radius: 5px;
+          transition: all 0.2s ease;
+          color: #f8495e;
+        }
+      }
+    }
+  }
+  
+  /* ✅ Large screens - 1920px */
+  @media (min-width: 1600px) {
+    .navbar {
+      .wrapper {
+        max-width: 1600px;
+  
+        #logo {
+          height: 80px;
+          width: 80px;
+        }
+  
+        span {
+          font-size: 48px;
+        }
+  
+        .part2 {
+          font-size: 22px;
+        }
+  
+        .bar {
+          gap: 30px;
+        }
+      }
+    }
+  }
+  
+  /* ✅ Tablets (768px - 1024px) */
+  @media (max-width: 1024px) {
+    .navbar {
+      height: 80px;
+  
+      .wrapper {
+        max-width: 95%;
+        padding: 0 10px;
+  
+        #logo {
+          height: 60px;
+          width: 60px;
+        }
+  
+        .part1 {
+          gap: 15px;
+        }
+  
+        .part2 {
+          font-size: 18px;
+        }
+  
+        span {
+          font-size: 32px;
+        }
+  
+        .bar {
+          gap: 15px;
+        }
+      }
+    }
+  }
+  
+  /* ✅ Mobile devices (481px - 767px) */
+  @media (max-width: 768px) {
+    .navbar {
+      height: 70px;
+  
+      .wrapper {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 0 10px;
+  
+        #logo {
+          height: 50px;
+          width: 50px;
+        }
+  
+        .part1 {
+          gap: 10px;
+        }
+  
+        .part2 {
+          font-size: 16px;
+        }
+  
+        span {
+          font-size: 28px;
+        }
+  
+        .bar {
+          gap: 10px;
+        }
+      }
+    }
+  }
+  
+  /* ✅ Small mobile devices (≤480px) */
+  @media (max-width: 480px) {
+    .navbar {
+      height: 60px;
+  
+      .wrapper {
+        flex-direction: row; // ✅ Keep them in one row
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+    
+      .part1 {
+        flex-direction: row; // ✅ force logo + text side by side
+        align-items: center;
+        gap: 10px;
+      }
+  
+        #logo {
+          height: 40px;
+          width: 40px;
+        }
+  
+        .part2 {
+          font-size: 14px;
+          flex-direction: column;
+          gap: 5px;
+          
+        }
+  
+        span {
+          font-size: 22px;
+        }
+  
+        .bar {
+          flex-direction: column;
+          gap: 5px;
+        }
+      }
+    }
+  }
+  
+  .openbar {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: #990011;
+    z-index: 999;
+  }
+  
+  /* Show hamburger on small screens only */
+  @media (max-width: 768px) {
+    .openbar {
+      display: block;
+    }
+  
+    .navbar {
+      .wrapper {
+        flex-direction: row;
+        justify-content: space-between;
+        position: relative;
+  
+        .part2 {
+          display: none;
+          position: absolute;
+          top: 70px;
+          right: 10px;
+          background: #fcf6f5;
+          flex-direction: column;
+          padding: 10px 20px;
+          border-radius: 8px;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+          z-index: 1000;
+  
+          &.open {
+            display: flex;
+          }
+  
+          .bar {
+            flex-direction: column;
+            gap: 10px;
+          }
+  
+          .hover {
+            font-size: 16px;
+          }
+        }
+      }
+    }
+  }

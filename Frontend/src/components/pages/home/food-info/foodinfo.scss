@@ -1,0 +1,217 @@
+.foodinfo {
+    height: 100%;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+
+    .infoText {
+        position: relative;
+        z-index: 1;
+
+        .slidingTextContainer {
+            position: absolute;
+            font-size: 47vh;
+            top: 10%;
+            left: 50%;
+            transform: translateX(-50%);
+            white-space: nowrap;
+            color: #990015;
+            width: 100%;
+            z-index: 0;
+            opacity: 0.025;
+            font-weight: bold;
+        }
+
+        .food-design {
+            height: 350px;
+            width: 100%;
+            position: relative;
+            margin-top: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            .food-video {
+                height: 320px;
+                width: 360px;
+                border-radius: 50%;
+                margin-left: 50px;
+                border: 2px solid #990015;
+                overflow: hidden;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background-color: black;
+                box-shadow: 0px 0px 30px rgba(153, 0, 21, 0.7);
+            
+                video {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover; 
+                    border-radius: 50%;
+                }
+            }
+
+            .food-text {
+                width: 80%;
+                margin-right: 40px;
+                font-size: 24px;
+                font-weight: 500;
+                color: #990015;
+                text-align: justify;
+                padding: 20px;
+                line-height: 1.4;
+            }
+        }
+    }
+}
+@media (max-width: 1366px) {
+    .foodinfo {
+        .infoText {
+          .slidingTextContainer {
+            font-size: 20vh;
+            top: 5%;
+          }
+    
+          .food-design {
+            height: auto;
+            width: 100%;
+            margin-top: 10px;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            gap: 16px; 
+    
+            .food-video {
+              height: 300px;
+              width: 300px;
+              border-radius: 50%;
+              border: 2px solid #990015;
+              overflow: hidden;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              background-color: black;
+              box-shadow: 0px 0px 30px rgba(153, 0, 21, 0.7);
+    
+              video {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 50%;
+              }
+            }
+    
+            .food-text {
+              font-size: 20px;
+              width: 60%;
+              text-align: justify;
+            }
+          }
+        }
+      }
+  }
+  
+@media (max-width: 1024px) {
+    .foodinfo {
+      .infoText {
+        .slidingTextContainer {
+          font-size: 25vh;
+        }
+  
+        .food-design {
+          flex-direction: column;
+          align-items: center;
+          height: auto;
+  
+          .food-video {
+            width: 300px;
+            height: 300px;
+            margin-left: 0;
+            margin-bottom: 20px;
+          }
+  
+          .food-text {
+            width: 90%;
+            margin-right: 0;
+            font-size: 18px;
+            padding: 10px;
+          }
+        }
+      }
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .foodinfo {
+      .infoText {
+        .slidingTextContainer {
+          font-size: 20vh;
+          top: 5%;
+        }
+  
+        .food-design {
+          .food-video {
+            width: 220px;
+            height: 220px;
+
+            video{
+                border-radius: 0;
+            }
+          }
+  
+          .food-text {
+            font-size: 16px;
+          }
+        }
+      }
+    }
+  }
+  @media (max-width: 480px) {
+  .foodinfo {
+    .infoText {
+      .slidingTextContainer {
+        font-size: 20vh;
+        top: 5%;
+      }
+
+      .food-design {
+        height: auto;
+        width: 100%;
+        margin-top: 10px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 16px; // spacing between video and text
+
+        .food-video {
+          height: 100px;
+          width: 100px;
+          border-radius: 5%;
+          border: 2px solid #990015;
+          overflow: hidden;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background-color: black;
+          box-shadow: 0px 0px 30px rgba(153, 0, 21, 0.7);
+
+          video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 5%;
+          }
+        }
+
+        .food-text {
+          font-size: 12px;
+          width: 60%;
+          text-align: justify;
+        }
+      }
+    }
+  }
+}
